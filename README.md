@@ -1,16 +1,22 @@
-# calcimc
+# 🧮 Calculadora IMC & Calculadora Simples (Flutter)
 
-A new Flutter project.
+Um aplicativo Flutter que permite calcular o **IMC** e também realizar **operações matemáticas básicas** em uma **interface com duas abas (TabBar)**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+✅ **Calculadora de IMC**
+- Calcula o índice de massa corporal com base no peso e altura informados.  
+- Exibe o resultado com a **classificação** (Abaixo do peso, Peso normal, Sobrepeso, Obesidade, etc).  
+- Interface amigável e responsiva.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+✅ **Calculadora Simples**
+- Permite realizar operações básicas: adição, subtração, multiplicação e divisão.  
+- Layout limpo e intuitivo.  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+✅ **Navegação via TabBar**
+- Alternância entre as abas de forma rápida e fluida.  
+- Design consistente entre as telas.  
+
+---
